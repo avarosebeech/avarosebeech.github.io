@@ -78,7 +78,7 @@ figcaption{font-size:14px;color:var(--ink-soft);margin-top:8px}
 /* ---------- Footer ---------- */
 .site-foot{background:var(--forest);color:#C3D0BC;padding:56px 0 34px;font-size:15px}
 .site-foot a{color:var(--white)}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.foot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;max-width:720px}
 .foot-grid h3{color:var(--white);font-size:20px;margin-bottom:10px}
 .foot-grid p{margin:0 0 6px}
 .foot-bottom{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
